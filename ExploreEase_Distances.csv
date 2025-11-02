@@ -1,0 +1,41 @@
+City,From,To,Distance (km)
+Jaipur,Amber Fort,Jal Mahal,5
+Jaipur,Jal Mahal,Hawa Mahal,10
+Jaipur,Hawa Mahal,City Palace,15
+Jaipur,City Palace,Nahargarh Fort,20
+Nagpur,Deekshabhoomi,Futala Lake,5
+Nagpur,Futala Lake,Sitabuldi Fort,10
+Nagpur,Sitabuldi Fort,Ambazari Lake,15
+Nagpur,Ambazari Lake,Raman Science Centre,20
+Chennai,Marina Beach,Fort St. George,5
+Chennai,Fort St. George,Kapaleeshwarar Temple,10
+Chennai,Kapaleeshwarar Temple,Vivekananda House,15
+Chennai,Vivekananda House,Guindy Park,20
+Chandigarh,Rock Garden,Sukhna Lake,5
+Chandigarh,Sukhna Lake,Rose Garden,10
+Chandigarh,Rose Garden,Elante Mall,15
+Chandigarh,Elante Mall,Capitol Complex,20
+Amritsar,Golden Temple,Jallianwala Bagh,5
+Amritsar,Jallianwala Bagh,Wagah Border,10
+Amritsar,Wagah Border,Partition Museum,15
+Amritsar,Partition Museum,Durgiana Temple,20
+Bhopal,Upper Lake,Van Vihar,5
+Bhopal,Van Vihar,Taj-ul-Masajid,10
+Bhopal,Taj-ul-Masajid,Sanchi Stupa,15
+Bhopal,Sanchi Stupa,Birla Museum,20
+Delhi,Red Fort,Qutub Minar,5
+Delhi,Qutub Minar,India Gate,10
+Delhi,India Gate,Lotus Temple,15
+Delhi,Lotus Temple,Humayun’s Tomb,20
+Mumbai,Gateway of India,Marine Drive,5
+Mumbai,Marine Drive,Elephanta Caves,10
+Mumbai,Elephanta Caves,Juhu Beach,15
+Mumbai,Juhu Beach,Siddhivinayak Temple,20
+Kolkata,Victoria Memorial,Howrah Bridge,5
+Kolkata,Howrah Bridge,Dakshineswar Temple,10
+Kolkata,Dakshineswar Temple,Eden Gardens,15
+Kolkata,Eden Gardens,Science City,20
+Bengaluru,Lalbagh Garden,Cubbon Park,5
+Bengaluru,Cubbon Park,Bangalore Palace,10
+Bengaluru,Bangalore Palace,Vidhana Soudha,15
+Bengaluru,Vidhana Soudha,UB City,20

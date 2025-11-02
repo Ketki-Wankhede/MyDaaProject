@@ -1,0 +1,51 @@
+City,Transport,Cost,Comfort
+Jaipur,Cab,600,70
+Jaipur,Bus,200,40
+Jaipur,Metro,300,60
+Jaipur,Bike Rental,400,50
+Jaipur,Tourist Car,1500,100
+Nagpur,Cab,600,70
+Nagpur,Bus,200,40
+Nagpur,Metro,300,60
+Nagpur,Bike Rental,400,50
+Nagpur,Tourist Car,1500,100
+Chennai,Cab,600,70
+Chennai,Bus,200,40
+Chennai,Metro,300,60
+Chennai,Bike Rental,400,50
+Chennai,Tourist Car,1500,100
+Chandigarh,Cab,600,70
+Chandigarh,Bus,200,40
+Chandigarh,Metro,300,60
+Chandigarh,Bike Rental,400,50
+Chandigarh,Tourist Car,1500,100
+Amritsar,Cab,600,70
+Amritsar,Bus,200,40
+Amritsar,Metro,300,60
+Amritsar,Bike Rental,400,50
+Amritsar,Tourist Car,1500,100
+Bhopal,Cab,600,70
+Bhopal,Bus,200,40
+Bhopal,Metro,300,60
+Bhopal,Bike Rental,400,50
+Bhopal,Tourist Car,1500,100
+Delhi,Cab,600,70
+Delhi,Bus,200,40
+Delhi,Metro,300,60
+Delhi,Bike Rental,400,50
+Delhi,Tourist Car,1500,100
+Mumbai,Cab,600,70
+Mumbai,Bus,200,40
+Mumbai,Metro,300,60
+Mumbai,Bike Rental,400,50
+Mumbai,Tourist Car,1500,100
+Kolkata,Cab,600,70
+Kolkata,Bus,200,40
+Kolkata,Metro,300,60
+Kolkata,Bike Rental,400,50
+Kolkata,Tourist Car,1500,100
+Bengaluru,Cab,600,70
+Bengaluru,Bus,200,40
+Bengaluru,Metro,300,60
+Bengaluru,Bike Rental,400,50
+Bengaluru,Tourist Car,1500,100
